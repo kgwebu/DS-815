@@ -1,0 +1,6 @@
+room_id,room_name,capacity,fixed_cost,available
+R1,Study Lounge,40,200,1
+R2,Lecture Room A,60,300,1
+R3,Media Lounge,80,450,1
+R4,Rooftop Terrace,90,250,0
+R5,Auditorium,150,650,1
