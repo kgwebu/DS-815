@@ -1,0 +1,7 @@
+venue_id,venue_name,capacity,fixed_cost,available
+V01,Library Forum,200,2200,1
+V02,Studio,250,3000,1
+V03,Pavilion,280,3600,1
+V04,Main Hall,320,4200,1
+V05,Garden Court,260,2000,0
+V06,Seminar Suite,150,1500,1
